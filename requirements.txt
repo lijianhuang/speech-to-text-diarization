@@ -1,0 +1,7 @@
+torch
+openai-whisper
+pyannote.audio
+pydub
+transformers
+huggingface_hub
+python-dotenv
